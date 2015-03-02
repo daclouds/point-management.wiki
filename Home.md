@@ -32,8 +32,8 @@ verify(mockedList, times(1)).add("item");
 
 - 자랑, https://gist.github.com/TheGreatCho/f62995a54e310701b518
     - 현주 https://gist.github.com/TheGreatCho/2c0e73e017325f05cebc
-- 중근, https://github.com/SKP-EngEdu/VendingMachine/tree/master/src/main/java/com/skp/tdd
-    - 중근 
+- 중근, https://github.com/SKP-EngEdu/VendingMachine/tree/master/src/main/java/com/skp/bm
+    - 중근 https://github.com/SKP-EngEdu/VendingMachine/tree/master/src/test/java/com/skp/bm
 - 현주, https://gist.github.com/johyunju/821e996f222c55a0c464
     - 덕 https://gist.github.com/johyunju/7f95aa82c5da41bc6203
 - 덕, https://github.com/ChoDuk/VendingMachine
