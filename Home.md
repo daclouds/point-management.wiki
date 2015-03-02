@@ -34,3 +34,7 @@ verify(mockedList, times(1)).add("item");
 - 중근, https://github.com/SKP-EngEdu/VendingMachine/tree/master/src/main/java/com/skp/tdd
 - 현주, https://gist.github.com/johyunju/821e996f222c55a0c464
 - 덕, https://github.com/ChoDuk/VendingMachine
+
+- 추가 Spec
+- 넣은 금액보다 음료수가 비쌀 경우 "잔돈이 부족합니다." 오류 처리
+- 잔돈 개수 확인
