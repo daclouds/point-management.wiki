@@ -37,7 +37,7 @@ verify(mockedList, times(1)).add("item");
 - 현주, https://gist.github.com/johyunju/821e996f222c55a0c464
     - 덕 https://gist.github.com/johyunju/7f95aa82c5da41bc6203
 - 덕, https://github.com/ChoDuk/VendingMachine
-    - 자랑
+    - 자랑 https://github.com/ChoDuk/JarangVendingMachine.git
 
 - 추가 Spec
     - 넣은 금액보다 음료수가 비쌀 경우 "잔돈이 부족합니다." 오류 처리
