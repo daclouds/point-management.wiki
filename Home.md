@@ -30,7 +30,7 @@ verify(mockedList).add("item");
 verify(mockedList, times(1)).add("item");
 ```
 
-- https://gist.github.com/TheGreatCho/f62995a54e310701b518
-- https://github.com/SKP-EngEdu/VendingMachine/tree/master/src/main/java/com/skp/tdd
-- https://gist.github.com/johyunju/821e996f222c55a0c464
-- https://github.com/ChoDuk/VendingMachine
+- 자랑, https://gist.github.com/TheGreatCho/f62995a54e310701b518
+- 중근, https://github.com/SKP-EngEdu/VendingMachine/tree/master/src/main/java/com/skp/tdd
+- 현주, https://gist.github.com/johyunju/821e996f222c55a0c464
+- 덕, https://github.com/ChoDuk/VendingMachine
