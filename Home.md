@@ -35,7 +35,7 @@ verify(mockedList, times(1)).add("item");
 - 중근, https://github.com/SKP-EngEdu/VendingMachine/tree/master/src/main/java/com/skp/tdd
     - 중근 
 - 현주, https://gist.github.com/johyunju/821e996f222c55a0c464
-    - 덕
+    - 덕 https://gist.github.com/johyunju/7f95aa82c5da41bc6203
 - 덕, https://github.com/ChoDuk/VendingMachine
     - 자랑
 
